@@ -1,0 +1,20 @@
+newmtl h0
+Kd 0.329 0.792 0.690
+
+newmtl h1
+Kd 0.569 0.851 0.502
+
+newmtl h2
+Kd 0.961 0.804 0.314
+
+newmtl h3
+Kd 0.961 0.600 0.282
+
+newmtl h4
+Kd 0.902 0.314 0.353
+
+newmtl guessed
+Kd 0.647 0.451 0.882
+
+newmtl floor
+Kd 0.85 0.87 0.9

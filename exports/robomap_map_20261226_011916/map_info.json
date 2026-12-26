@@ -1,0 +1,40 @@
+{
+ "title": "map predicted by the car's AI",
+ "cell_cm": 10,
+ "layer_cm": 10,
+ "rows": 70,
+ "cols": 100,
+ "layers": 20,
+ "ai_prob": "probability that a cell blocks the car (0 = free, 1 = obstacle)",
+ "occupied3d": "voxels the 3D ultrasonic sensor found occupied, [layer, row, col], layer 0 = 0-10 cm",
+ "obj": "metres, y axis = height",
+ "scene": {
+  "type": "analyse locale (sans IA vision)",
+  "danger": 4,
+  "summary": "Analyse hors ligne : sorties repérées par des règles simples (panneaux EXIT, portes, fenêtres) et feu/fumée par couleur. Distances approximatives. Pour un vrai plan, utilisez l'analyse Claude.",
+  "recommendations": [
+   "Rester bas : la fumée monte.",
+   "Suivre le chemin 1 ; s'il est bloqué, le chemin 2."
+  ],
+  "routes": [
+   {
+    "score": 9.8,
+    "from": "photographer position",
+    "exit": "par où vous êtes entré (derrière vous, pas visible)",
+    "exit_kind": "door",
+    "exit_status": "unknown",
+    "seen": false,
+    "exit_cell": [
+     68,
+     45
+    ],
+    "start_cell": [
+     65,
+     45
+    ],
+    "length_m": 0.5,
+    "risk": 0.75
+   }
+  ]
+ }
+}
