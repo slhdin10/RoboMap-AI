@@ -1,0 +1,7 @@
+*.py linguist-detectable=true
+*.html linguist-detectable=false
+*.htm linguist-detectable=false
+*.mp4 linguist-detectable=false
+*.joblib linguist-detectable=false
+*.npz linguist-detectable=false
+*.zip linguist-detectable=false
